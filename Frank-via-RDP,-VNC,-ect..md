@@ -1,0 +1,3 @@
+I manage a lot of files on my home server, and to get the best from Frank I need his UI. But alas, Frank might not show up for everyone... originally I couldn't get Frank to display on my Linux server through a remote desktop session.
+
+If this happens to you, change your remote desktop session to **24-Bit Colour Depth**. Frank was built with Swing, and apparently it expects a 24-Bit Colour Depth to work.
